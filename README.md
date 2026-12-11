@@ -24,3 +24,4 @@
 /pstack:poteto-mode カレントディレクトリに "Hello, pstack!" と出力する最小スクリプトを作って実行して。完了条件は実行結果に "Hello, pstack!" が出ること。
 ```
 # pstack-hello-world
+# pstack-hello-world
